@@ -4,7 +4,7 @@
 with apy + Vim.
 
 I use a set of [personalized "snippets" or
-mappings](https://github.com/lervag/dotvim/blob/master/personal/ftplugin/markdown.vim#L12-L17)
+mappings](https://github.com/lervag/dotnvim/blob/030f2e30a3144010f99e6739a6c61945d8851f07/ftplugin/markdown.vim#L9-L11)
 that I use to easily convert lists of questions and answers into proper markdown.
 
 ## Example workflow
